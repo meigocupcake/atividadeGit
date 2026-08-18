@@ -1,1 +1,1 @@
-Linha alterada na branch A e B juntas.
+Linha alterada na branch A e B juntas após pull request.
