@@ -1,1 +1,1 @@
-Texto teste
+Linha alterada na branch A.
