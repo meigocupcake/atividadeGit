@@ -1,1 +1,1 @@
-Linha alterada na branch B.
+Linha alterada na branch A e B juntas.
